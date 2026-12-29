@@ -1,0 +1,21 @@
+ĐIỀU KIỆN DÙNG APP URPET
+
+1. Miễn phí cho mục đích cá nhân. Không bán, không cho thuê, không gộp vào sản phẩm thu tiền.
+2. Được chia sẻ nguyên vẹn cho người khác. Không sửa rồi phát tán lại, không gỡ file này.
+   Tốt nhất là gửi link tải gốc (github.com/thor7color/urpet) thay vì chuyền file, để tránh nhận phải
+   bản bị người khác sửa.
+3. App được cung cấp như hiện có, không cam kết chạy đúng trên mọi máy. Người dùng tự quyết định
+   và tự chịu trách nhiệm khi cài và dùng trên máy của mình, trong phạm vi pháp luật cho phép.
+   Máy công ty: hỏi người quản lý máy trước khi dùng.
+4. Riêng tư: app đọc vị trí, nút và bánh xe của chuột, biết lúc nào có gõ phím (không biết phím nào),
+   và xem cửa sổ đang dùng có chiếm toàn màn hình không (không đọc tên hay nội dung).
+   App không lưu, không gửi các thông tin này đi đâu. Bản Windows hỏi GitHub mỗi ngày một lần xem có
+   bản mới (tắt được trong cài đặt); bản Mac không kết nối mạng sau khi cài.
+5. Hình con vật do AI (Google Gemini) vẽ theo yêu cầu riêng cho app này.
+   App không liên quan tới sản phẩm hay công ty nào khác.
+6. App dùng Electron (giấy phép MIT) và Chromium. Xem LICENSE và LICENSES.chromium.html,
+   các phần đó theo giấy phép riêng của chúng.
+
+KIỂM TRA FILE TẢI VỀ (không bắt buộc)
+Mở PowerShell, gõ:  Get-FileHash "đường dẫn tới file zip"
+So dòng Hash với mã được đăng cạnh link tải gốc. Khác nhau thì đừng mở file.
