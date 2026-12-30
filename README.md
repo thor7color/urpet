@@ -1,6 +1,6 @@
 # Urpet
 
-Thú cưng nhỏ chạy theo con trỏ chuột trên máy tính. Có 6 con: mèo cam, mèo ta, husky, doberman, collie, maltese.
+Thú cưng nhỏ chạy theo con trỏ chuột trên máy tính. Có hai kiểu: chibi (mèo cam, mèo ta, husky, doberman, collie, maltese) và tả thực (mèo cam, mèo ta).
 
 ![6 con vật và 4 skin của Urpet](urpet.jpg)
 
@@ -16,6 +16,10 @@ Thú cưng nhỏ chạy theo con trỏ chuột trên máy tính. Có 6 con: mèo
 - Tủ đồ cho mèo cam và mèo ta: phối một món trên đầu với một món ở cổ, xem thử bằng hình 3D xoay được. Có 6 món Tết (khăn đóng, nón lá, hoa mai, cổ áo dài, bao lì xì, chuông), đồ Noel, nơ hồng và cà vạt.
 
   ![Tủ đồ của Urpet](tu-do.jpg)
+
+- Kiểu tả thực: hai con mèo trông như thật, ngồi trong phòng nắng ở Tủ đồ, nhảy theo chuột trên màn hình. Kiểu này chưa có đồ để mặc.
+
+  ![Kiểu tả thực trong Tủ đồ](ta-thuc.jpg)
 
 - Đi theo chuột, dập chân khi bấm, ngồi, nằm rồi ngủ khi để yên.
 - Tự mờ khi bạn gõ phím. Bản Windows còn tự mờ khi trỏ vào chữ và tự ẩn khi xem toàn màn hình.
