@@ -13,15 +13,18 @@ Thú cưng nhỏ chạy theo con trỏ chuột trên máy tính. Có 6 con: mèo
 
 ## Có gì
 
-- Skin cho mèo: mèo cam có nón Noel, nơ hồng; mèo ta có nơ hồng, cà vạt jean.
+- Tủ đồ cho mèo cam và mèo ta: phối một món trên đầu với một món ở cổ, xem thử bằng hình 3D xoay được. Có 6 món Tết (khăn đóng, nón lá, hoa mai, cổ áo dài, bao lì xì, chuông), đồ Noel, nơ hồng và cà vạt.
+
+  ![Tủ đồ của Urpet](tu-do.jpg)
+
 - Đi theo chuột, dập chân khi bấm, ngồi, nằm rồi ngủ khi để yên.
 - Tự mờ khi bạn gõ phím. Bản Windows còn tự mờ khi trỏ vào chữ và tự ẩn khi xem toàn màn hình.
 - Nhắc uống nước, đứng dậy, nghỉ mắt hoặc lời nhắc bạn tự viết, lặp lại theo phút hoặc đúng giờ. Tới giờ con vật vẫy tay, ngồi hai chân, quay vòng. Lắc nhẹ chuột để tắt.
-- Bản Windows tự tìm bản mới mỗi ngày, bấm mới cài.
+- Tự tìm bản mới mỗi ngày, bấm mới cài. Bản Mac có từ 0.8.0: đang dùng bản Mac cũ hơn thì tải và cài lại một lần.
 
 ## Riêng tư
 
-App không thu thập và không gửi dữ liệu của bạn. App biết vị trí và nút chuột, biết lúc nào có gõ phím nhưng không biết phím nào. Bản Windows chỉ vào mạng để hỏi kho này xem có bản mới, tắt được trong cài đặt.
+App không thu thập và không gửi dữ liệu của bạn. App biết vị trí và nút chuột, biết lúc nào có gõ phím nhưng không biết phím nào. App chỉ vào mạng để hỏi kho này xem có bản mới, tắt được trong cài đặt.
 
 ## Điều kiện dùng
 

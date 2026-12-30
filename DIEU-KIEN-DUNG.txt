@@ -9,8 +9,8 @@
    Máy công ty: hỏi người quản lý máy trước khi dùng.
 4. Riêng tư: app đọc vị trí, nút và bánh xe của chuột, biết lúc nào có gõ phím (không biết phím nào),
    và xem cửa sổ đang dùng có chiếm toàn màn hình không (không đọc tên hay nội dung).
-   App không lưu, không gửi các thông tin này đi đâu. Bản Windows hỏi GitHub mỗi ngày một lần xem có
-   bản mới (tắt được trong cài đặt); bản Mac không kết nối mạng sau khi cài.
+   App không lưu, không gửi các thông tin này đi đâu. App hỏi GitHub mỗi ngày một lần xem có
+   bản mới (tắt được trong cài đặt), ngoài ra không kết nối mạng.
 5. Hình con vật do AI (Google Gemini) vẽ theo yêu cầu riêng cho app này.
    App không liên quan tới sản phẩm hay công ty nào khác.
 6. App dùng Electron (giấy phép MIT) và Chromium. Xem LICENSE và LICENSES.chromium.html,
