@@ -17,7 +17,7 @@ Thú cưng nhỏ chạy theo con trỏ chuột trên máy tính. Có hai kiểu:
 
   ![Tủ đồ của Urpet](tu-do.jpg)
 
-- Kiểu tả thực: hai con mèo trông như thật, ngồi trong phòng nắng ở Tủ đồ, nhảy theo chuột trên màn hình. Kiểu này chưa có đồ để mặc.
+- Kiểu tả thực: hai con mèo trông như thật, ngồi trong phòng nắng ở Tủ đồ, đi, chạy và vồ chuột trên màn hình. Kiểu này chưa có đồ để mặc.
 
   ![Kiểu tả thực trong Tủ đồ](ta-thuc.jpg)
 
