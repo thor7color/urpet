@@ -13,7 +13,8 @@ Thú cưng nhỏ chạy theo con trỏ chuột trên máy tính. Có hai kiểu:
 
 ## Có gì
 
-- Tủ đồ cho mèo cam và mèo ta: phối một món trên đầu với một món ở cổ, xem thử bằng hình 3D xoay được. Có 6 món Tết (khăn đóng, nón lá, hoa mai, cổ áo dài, bao lì xì, chuông), đồ Noel, nơ hồng và cà vạt.
+- Tủ đồ cho cả 6 con kiểu chibi: phối một món trên đầu với một món ở cổ, xem thử bằng hình 3D xoay được. Có 6 món Tết (khăn đóng, nón lá, hoa mai, cổ áo dài, bao lì xì, chuông), đồ Noel và nơ hồng; mèo ta có thêm cà vạt.
+- Chọn việc con vật làm khi bạn dừng chuột: ngồi, đứng, nằm, ngủ, vẫy tay, đứng hai chân, quay vòng hoặc nhảy.
 
   ![Tủ đồ của Urpet](tu-do.jpg)
 
